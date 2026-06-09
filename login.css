@@ -1,0 +1,43 @@
+  h1{
+    font-size: 100px;
+    color: green;
+    font-weight: 500px;
+    }
+    .form-title{
+        color: teal;
+    }
+    #subtitle{
+        font-size: 40px;
+        color: blue;
+    
+    }
+    p,h1,h2,h3{
+        font-family: Arial;
+    }
+    button[type=submit] {
+        color: white;
+    } 
+
+    form h1{
+        color:bisque;
+    }
+       
+    h1:hover{
+        color: greenyellow;
+    
+    }
+        
+    button{
+        margin-top:30px;
+        padding-left: 20px;
+        padding-right: 20px;
+        background-color: black;
+        border : 2px solid rebeccapurple;
+    }
+    
+    form{
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
